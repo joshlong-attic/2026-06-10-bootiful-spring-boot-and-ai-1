@@ -1,1 +1,2 @@
-# 2026-06-10-bootiful-spring-boot
+# Bootiful Spring Boot
+
