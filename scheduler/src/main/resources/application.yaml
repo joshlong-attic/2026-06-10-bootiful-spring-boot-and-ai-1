@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: scheduler
+  ai:
+    mcp:
+      server:
+        protocol: streamable
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: http://localhost:9090
+server:
+  port: 8081
