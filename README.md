@@ -1,2 +1,2 @@
-# Bootiful Spring Boot
+# Bootiful Spring Boot and Spring AI
 
